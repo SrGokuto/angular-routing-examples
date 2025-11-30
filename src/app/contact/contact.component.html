@@ -1,0 +1,120 @@
+<div class="contact-container">
+  <div class="header">
+    <h1>📬 Contacto</h1>
+    <p>Completa el formulario y observa tu tarjeta de presentación actualizarse en tiempo real</p>
+  </div>
+
+  <div class="content-grid">
+    <div class="form-section">
+      <div class="form-card">
+        <h2>Formulario de Contacto</h2>
+        <form>
+          <div class="form-group">
+            <label for="nombre">
+              <span class="icon">👤</span>
+              Nombre Completo
+            </label>
+            <input 
+              type="text" 
+              id="nombre" 
+              name="nombre"
+              [(ngModel)]="contactForm.nombre"
+              placeholder="Ingresa tu nombre completo"
+              class="form-control"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="ocupacion">
+              <span class="icon">💼</span>
+              Ocupación
+            </label>
+            <input 
+              type="text" 
+              id="ocupacion" 
+              name="ocupacion"
+              [(ngModel)]="contactForm.ocupacion"
+              placeholder="Tu profesión u ocupación"
+              class="form-control"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">
+              <span class="icon">✉️</span>
+              Mensaje Personal
+            </label>
+            <textarea 
+              id="mensaje" 
+              name="mensaje"
+              [(ngModel)]="contactForm.mensaje"
+              placeholder="Escribe tu mensaje aquí..."
+              rows="6"
+              class="form-control"
+            ></textarea>
+          </div>
+
+          <div class="form-info">
+            <p>
+              <strong>💡 Tip:</strong> La tarjeta de presentación se actualiza automáticamente 
+              mientras escribes. Prueba a ingresar información en los campos.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <div class="preview-card">
+        <h2>Vista Previa de la Tarjeta</h2>
+        <div class="business-card">
+          <div class="card-header">
+            <div class="avatar">
+              {{ contactForm.nombre ? contactForm.nombre.charAt(0).toUpperCase() : '?' }}
+            </div>
+          </div>
+          
+          <div class="card-body">
+            <h3 class="card-name">
+              {{ contactForm.nombre || 'Tu Nombre' }}
+            </h3>
+            <p class="card-occupation">
+              {{ contactForm.ocupacion || 'Tu Ocupación' }}
+            </p>
+            
+            <div class="card-divider"></div>
+            
+            <div class="card-message">
+              <h4>Mensaje:</h4>
+              <p>{{ contactForm.mensaje || 'Tu mensaje aparecerá aquí...' }}</p>
+            </div>
+            
+            <div class="card-footer">
+              <div class="contact-info">
+                <span class="info-item">📧 contacto@email.com</span>
+                <span class="info-item">📱 +123 456 7890</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="card-pattern"></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-value">{{ contactForm.nombre.length }}</span>
+            <span class="stat-label">Caracteres (Nombre)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">{{ contactForm.ocupacion.length }}</span>
+            <span class="stat-label">Caracteres (Ocupación)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">{{ contactForm.mensaje.length }}</span>
+            <span class="stat-label">Caracteres (Mensaje)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

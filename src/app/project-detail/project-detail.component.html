@@ -1,0 +1,197 @@
+<div class="project-detail-container">
+  <div class="back-navigation">
+    <a routerLink="/projects" class="back-btn">
+      ← Volver a Proyectos
+    </a>
+  </div>
+
+  @switch (projectId) {
+    @case (1) {
+      <div class="project-detail">
+        <div class="project-header">
+          <img [src]="projectsData[1].image" [alt]="projectsData[1].title">
+          <div class="header-content">
+            <h1>{{ projectsData[1].title }}</h1>
+            <p class="subtitle">{{ projectsData[1].description }}</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="section">
+            <h2>📋 Descripción Completa</h2>
+            <p>{{ projectsData[1].fullDescription }}</p>
+          </div>
+
+          <div class="section">
+            <h2>🛠️ Tecnologías Utilizadas</h2>
+            <div class="technologies">
+              @for (tech of projectsData[1].technologies; track tech) {
+                <span class="tech-badge">{{ tech }}</span>
+              }
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>✨ Características Principales</h2>
+            <ul class="features-list">
+              @for (feature of projectsData[1].features; track feature) {
+                <li>{{ feature }}</li>
+              }
+            </ul>
+          </div>
+
+          <div class="section actions">
+            <a [href]="projectsData[1].demoUrl" target="_blank" class="btn btn-primary">
+              Ver Demo
+            </a>
+            <a [href]="projectsData[1].repoUrl" target="_blank" class="btn btn-secondary">
+              Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+    @case (2) {
+      <div class="project-detail">
+        <div class="project-header">
+          <img [src]="projectsData[2].image" [alt]="projectsData[2].title">
+          <div class="header-content">
+            <h1>{{ projectsData[2].title }}</h1>
+            <p class="subtitle">{{ projectsData[2].description }}</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="section">
+            <h2>📋 Descripción Completa</h2>
+            <p>{{ projectsData[2].fullDescription }}</p>
+          </div>
+
+          <div class="section">
+            <h2>🛠️ Tecnologías Utilizadas</h2>
+            <div class="technologies">
+              @for (tech of projectsData[2].technologies; track tech) {
+                <span class="tech-badge">{{ tech }}</span>
+              }
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>✨ Características Principales</h2>
+            <ul class="features-list">
+              @for (feature of projectsData[2].features; track feature) {
+                <li>{{ feature }}</li>
+              }
+            </ul>
+          </div>
+
+          <div class="section actions">
+            <a [href]="projectsData[2].demoUrl" target="_blank" class="btn btn-primary">
+              Ver Demo
+            </a>
+            <a [href]="projectsData[2].repoUrl" target="_blank" class="btn btn-secondary">
+              Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+    @case (3) {
+      <div class="project-detail">
+        <div class="project-header">
+          <img [src]="projectsData[3].image" [alt]="projectsData[3].title">
+          <div class="header-content">
+            <h1>{{ projectsData[3].title }}</h1>
+            <p class="subtitle">{{ projectsData[3].description }}</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="section">
+            <h2>📋 Descripción Completa</h2>
+            <p>{{ projectsData[3].fullDescription }}</p>
+          </div>
+
+          <div class="section">
+            <h2>🛠️ Tecnologías Utilizadas</h2>
+            <div class="technologies">
+              @for (tech of projectsData[3].technologies; track tech) {
+                <span class="tech-badge">{{ tech }}</span>
+              }
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>✨ Características Principales</h2>
+            <ul class="features-list">
+              @for (feature of projectsData[3].features; track feature) {
+                <li>{{ feature }}</li>
+              }
+            </ul>
+          </div>
+
+          <div class="section actions">
+            <a [href]="projectsData[3].demoUrl" target="_blank" class="btn btn-primary">
+              Ver Demo
+            </a>
+            <a [href]="projectsData[3].repoUrl" target="_blank" class="btn btn-secondary">
+              Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+    @case (4) {
+      <div class="project-detail">
+        <div class="project-header">
+          <img [src]="projectsData[4].image" [alt]="projectsData[4].title">
+          <div class="header-content">
+            <h1>{{ projectsData[4].title }}</h1>
+            <p class="subtitle">{{ projectsData[4].description }}</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="section">
+            <h2>📋 Descripción Completa</h2>
+            <p>{{ projectsData[4].fullDescription }}</p>
+          </div>
+
+          <div class="section">
+            <h2>🛠️ Tecnologías Utilizadas</h2>
+            <div class="technologies">
+              @for (tech of projectsData[4].technologies; track tech) {
+                <span class="tech-badge">{{ tech }}</span>
+              }
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>✨ Características Principales</h2>
+            <ul class="features-list">
+              @for (feature of projectsData[4].features; track feature) {
+                <li>{{ feature }}</li>
+              }
+            </ul>
+          </div>
+
+          <div class="section actions">
+            <a [href]="projectsData[4].demoUrl" target="_blank" class="btn btn-primary">
+              Ver Demo
+            </a>
+            <a [href]="projectsData[4].repoUrl" target="_blank" class="btn btn-secondary">
+              Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+    @default {
+      <div class="not-found">
+        <h2>🔍 Proyecto no encontrado</h2>
+        <p>El proyecto que buscas no existe.</p>
+        <a routerLink="/projects" class="btn btn-primary">Volver a Proyectos</a>
+      </div>
+    }
+  }
+</div>

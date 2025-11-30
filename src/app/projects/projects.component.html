@@ -1,0 +1,31 @@
+<div class="projects-container">
+  <div class="header">
+    <h1>Mis Proyectos</h1>
+    <p>Explora algunos de los proyectos en los que he trabajado</p>
+  </div>
+
+  <div class="projects-grid">
+    @for (project of projects; track project.id) {
+      <div class="project-card">
+        <div class="project-image">
+          <img [src]="project.image" [alt]="project.title">
+          <div class="project-overlay">
+            <a [routerLink]="['/projects', project.id]" class="view-details-btn">
+              Ver Detalles
+            </a>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>{{ project.title }}</h3>
+          <p class="project-description">{{ project.description }}</p>
+          <div class="technologies">
+            @for (tech of project.technologies; track tech) {
+              <span class="tech-badge">{{ tech }}</span>
+            }
+          </div>
+          <button (click)="openLink(project.link)" class="project-link-btn">Ver en GitHub</button>
+        </div>
+      </div>
+    }
+  </div>
+</div>

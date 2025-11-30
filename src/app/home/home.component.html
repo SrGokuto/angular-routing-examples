@@ -1,0 +1,38 @@
+<div class="home-container">
+  <div class="hero-section">
+    <div class="profile-image">
+      <img [src]="personalInfo.image" [alt]="personalInfo.name">
+    </div>
+    <h1>{{ personalInfo.name }}</h1>
+    <h2>{{ personalInfo.title }}</h2>
+    <p class="bio">{{ personalInfo.bio }}</p>
+  </div>
+
+  <div class="content-grid">
+    <div class="card interests-card">
+      <h3>🎯 Mis Intereses</h3>
+      <ul class="interests-list">
+        @for (interest of personalInfo.interests; track interest) {
+          <li>{{ interest }}</li>
+        }
+      </ul>
+    </div>
+
+    <div class="card skills-card">
+      <h3>💻 Mis Habilidades</h3>
+      <div class="skills-list">
+        @for (skill of personalInfo.skills; track skill.name) {
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-percentage">{{ skill.level }}%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" [style.width.%]="skill.level"></div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>
